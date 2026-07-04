@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "topic": "rust",
+  "slug": "rust",
+  "created": "2026-07-04",
+  "domains": [
+    {
+      "name": "语言基础",
+      "slug": "language-basics",
+      "concepts": [
+        {
+          "name": "变量与可变性",
+          "slug": "variables-mutability",
+          "status": "mastered",
+          "confidence": 0.75,
+          "practice_count": 0,
+          "explain_count": 0,
+          "last_explained": null,
+          "last_practiced": null,
+          "details": ["let / let mut / const / static", "shadowing 遮蔽"]
+        },
+        {
+          "name": "原始类型与字面量",
+          "slug": "primitive-types",
+          "status": "in_progress",
+          "confidence": 0.4,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["整数 i32/u64/isize、浮点 f64、bool、char", "元组与数组", "类型后缀字面量 10i32"]
+        },
+        {
+          "name": "控制流",
+          "slug": "control-flow",
+          "status": "in_progress",
+          "confidence": 0.4,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["if/else 是表达式", "loop/while/for", "break 带返回值"]
+        },
+        {
+          "name": "函数",
+          "slug": "functions",
+          "status": "mastered",
+          "confidence": 0.8,
+          "practice_count": 0,
+          "explain_count": 0,
+          "last_explained": null,
+          "last_practiced": null,
+          "details": ["fn 定义、参数与返回值", "语句 vs 表达式"]
+        },
+        {
+          "name": "字符串与切片",
+          "slug": "strings-slices",
+          "status": "in_progress",
+          "confidence": 0.4,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["String vs &str", "UTF-8 编码与字节/字符", "切片 &[T] 与范围语法"]
+        }
+      ]
+    },
+    {
+      "name": "所有权系统",
+      "slug": "ownership-system",
+      "concepts": [
+        {
+          "name": "所有权与移动语义",
+          "slug": "ownership-move",
+          "status": "mastered",
+          "confidence": 0.7,
+          "practice_count": 0,
+          "explain_count": 0,
+          "last_explained": null,
+          "last_practiced": null,
+          "details": ["所有权规则", "移动语义 Move (Copy trait 的例外)", "Clone 与深拷贝"]
+        },
+        {
+          "name": "引用与借用",
+          "slug": "references-borrowing",
+          "status": "mastered",
+          "confidence": 0.75,
+          "practice_count": 0,
+          "explain_count": 0,
+          "last_explained": null,
+          "last_practiced": null,
+          "details": ["不可变引用 &T 与可变引用 &mut T", "借用规则（一个可变 OR 多个不可变）", "NLL 非词法生命周期"]
+        },
+        {
+          "name": "生命周期",
+          "slug": "lifetimes",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["显式生命周期参数 'a", "生命周期省略规则", "'static 与生命周期约束"]
+        },
+        {
+          "name": "智能指针",
+          "slug": "smart-pointers",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["Box<T> 堆分配", "Rc<T> / Arc<T> 引用计数共享", "RefCell<T> / Mutex 内部可变性"]
+        }
+      ]
+    },
+    {
+      "name": "数据结构与模式匹配",
+      "slug": "data-structures",
+      "concepts": [
+        {
+          "name": "结构体",
+          "slug": "structs",
+          "status": "mastered",
+          "confidence": 0.8,
+          "practice_count": 0,
+          "explain_count": 0,
+          "last_explained": null,
+          "last_practiced": null,
+          "details": ["命名字段结构体 / 元组结构体 / 单元结构体", "更新语法 ..", "派生 Debug/Clone"]
+        },
+        {
+          "name": "枚举",
+          "slug": "enums",
+          "status": "mastered",
+          "confidence": 0.75,
+          "practice_count": 0,
+          "explain_count": 0,
+          "last_explained": null,
+          "last_practiced": null,
+          "details": ["代数数据类型 ADT", "Option<T> 与 null 安全", "带数据的枚举变体"]
+        },
+        {
+          "name": "模式匹配",
+          "slug": "pattern-matching",
+          "status": "in_progress",
+          "confidence": 0.15,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["match 穷尽性", "if let / while let / let-else", "解构与绑定 @ / ..="]
+        },
+        {
+          "name": "方法与关联函数",
+          "slug": "methods",
+          "status": "in_progress",
+          "confidence": 0.4,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["impl 块、self/&self/&mut self", "关联函数（类似静态方法）", "运算符重载 via traits"]
+        },
+        {
+          "name": "集合",
+          "slug": "collections",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["Vec<T> 动态数组", "HashMap<K,V> / BTreeMap", "VecDeque / LinkedList 等"]
+        }
+      ]
+    },
+    {
+      "name": "特质与泛型",
+      "slug": "traits-generics",
+      "concepts": [
+        {
+          "name": "特质 Traits",
+          "slug": "traits",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["trait 定义与实现（类比 TS interface）", "默认方法", "常见 trait: Display/Debug/Clone/From"]
+        },
+        {
+          "name": "泛型与特质约束",
+          "slug": "generics-trait-bounds",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["泛型函数/结构体 <T>", "trait bound: <T: Trait>", "impl Trait 语法、where 子句"]
+        },
+        {
+          "name": "特质对象与分发",
+          "slug": "trait-objects",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["dyn Trait 动态分发（类比联合类型）", "静态分发 vs 动态分发", "对象安全 trait"]
+        }
+      ]
+    },
+    {
+      "name": "错误处理",
+      "slug": "error-handling",
+      "concepts": [
+        {
+          "name": "Option 与 Result",
+          "slug": "option-result",
+          "status": "in_progress",
+          "confidence": 0.15,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["Option<T> 处理缺失值", "Result<T, E> 处理可恢复错误", "panic! 不可恢复错误"]
+        },
+        {
+          "name": "? 运算符与错误传播",
+          "slug": "question-operator",
+          "status": "in_progress",
+          "confidence": 0.15,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["? 提前返回错误", "From trait 自动转换错误类型", "unwrap / expect / unwrap_or"]
+        },
+        {
+          "name": "自定义错误",
+          "slug": "custom-errors",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["实现 Error trait", "thiserror 派生库", "anyhow 应用层错误聚合"]
+        }
+      ]
+    },
+    {
+      "name": "函数式特性",
+      "slug": "functional-features",
+      "concepts": [
+        {
+          "name": "闭包",
+          "slug": "closures",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["闭包语法 |x| {}", "捕获方式 Fn/FnMut/FnOnce", "move 闭包"]
+        },
+        {
+          "name": "迭代器",
+          "slug": "iterators",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["Iterator trait 与 next", "适配器 map/filter/take", "消费器 collect/fold/sum、零成本抽象"]
+        }
+      ]
+    },
+    {
+      "name": "模块与工程化",
+      "slug": "modules-tooling",
+      "concepts": [
+        {
+          "name": "模块系统",
+          "slug": "module-system",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["mod / pub / use / as", "crate 根与文件路径规则", "pub(crate) 可见性"]
+        },
+        {
+          "name": "Cargo 与 Crate",
+          "slug": "cargo-crates",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["Cargo.toml / Cargo.lock", "bin/lib crate、workspace", "crates.io 依赖管理与 features"]
+        },
+        {
+          "name": "测试",
+          "slug": "testing",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["#[test] 单元测试", "tests/ 集成测试", "文档测试 doctest、#[cfg(test)]"]
+        }
+      ]
+    },
+    {
+      "name": "并发与异步",
+      "slug": "concurrency-async",
+      "concepts": [
+        {
+          "name": "线程与消息传递",
+          "slug": "threads-channels",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["std::thread::spawn", "mpsc channel（Do not communicate by sharing）", "JoinHandle"]
+        },
+        {
+          "name": "共享状态",
+          "slug": "shared-state",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["Mutex<T> / RwLock<T>", "Arc<T> 原子引用计数", "Send 与 Sync marker trait"]
+        },
+        {
+          "name": "async/await 与 Tokio",
+          "slug": "async-await",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["Future trait 与 .await", "Tokio 运行时", "Pin / Select / 并发原语"]
+        }
+      ]
+    },
+    {
+      "name": "宏与元编程",
+      "slug": "macros",
+      "concepts": [
+        {
+          "name": "声明宏",
+          "slug": "declarative-macros",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["macro_rules! 与模式匹配", "vec!/println!/format! 等内置宏"]
+        },
+        {
+          "name": "过程宏与 derive",
+          "slug": "procedural-macros",
+          "status": "in_progress",
+          "confidence": 0.2,
+          "practice_count": 0,
+          "explain_count": 1,
+          "last_explained": "2026-07-04",
+          "last_practiced": null,
+          "details": ["#[derive(Debug, Clone, Serialize)]", "属性宏 / 函数式宏"]
+        }
+      ]
+    }
+  ]
+}
